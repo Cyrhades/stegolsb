@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*-secret.txt
+.DS_Store
+.vscode/
+venv/
+env/
